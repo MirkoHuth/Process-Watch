@@ -2,7 +2,7 @@
 
 **See which programs run on your Windows PC, what started them and what they use, and get warned when something looks suspicious.**
 
-[Deutsche Anleitung](LIESMICH.md) · [Build from source](#build-from-source) · [Privacy](#privacy) · Sister apps: [Net Watch](https://github.com/MirkoHuth/Net-Watch), [File Watch](https://github.com/MirkoHuth/File-Watch)
+[Deutsche Anleitung](LIESMICH.md) · [Build from source](#build-from-source) · [Privacy](#privacy) · Sister apps: [Net Watch](https://github.com/MirkoHuth/Net-Watch), [File Watch](https://github.com/MirkoHuth/File-Watch), [LAN Watch](https://github.com/MirkoHuth/LAN-Watch), [Defender Watch](https://github.com/MirkoHuth/Defender-Watch)
 
 ![Live view: starters on the left, the programs they started on the right](docs/screenshots/live.png)
 
